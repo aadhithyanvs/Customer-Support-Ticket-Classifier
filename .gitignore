@@ -1,0 +1,10 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Large DistilBERT model files (keep locally, do not upload)
+Week3_Day5_First_Half/models/distilbert_category/
+Week3_Day5_First_Half/models/distilbert_category_final/
